@@ -211,3 +211,9 @@ Python 包版本由该文件统一读取；发布 workflow 会检查包版本与
 到内部 PyPI 镜像，应用直接使用 `python3 -m pip install jms-pam`。
 
 ## 1.0.2 账号与事件接口
+
+## 许可证
+
+Copyright (c) 2014-2026 FIT2CLOUD, All rights reserved.
+
+本项目基于 GNU General Public License version 3（GPLv3）许可，与 [JumpServer 主仓库](https://github.com/jumpserver/jumpserver)一致。完整许可文本请参阅 [LICENSE](LICENSE)。
